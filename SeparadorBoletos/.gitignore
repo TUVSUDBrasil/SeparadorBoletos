@@ -1,0 +1,20 @@
+﻿## Build
+bin/
+obj/
+
+## Visual Studio
+.vs/
+*.user
+*.suo
+*.cache
+*.pdb
+
+## Logs
+*.log
+
+## Publish
+publish/
+
+## Arquivos locais
+appsettings.json
+appsettings.Development.json
