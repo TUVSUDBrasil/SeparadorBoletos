@@ -11,6 +11,7 @@ using Ghostscript.NET.Rasterizer;
 using SkiaSharp;
 using Tesseract;
 
+
 class Program
 {
     // ===== PASTAS =====
